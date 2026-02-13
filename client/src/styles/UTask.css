@@ -1,0 +1,74 @@
+.utask-layout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #64748b, #94a3b8);
+}
+
+.utask-main {
+  margin-left: 260px;
+  padding: 40px;
+}
+
+/* HEADER */
+.utask-header {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.utask-header h2 {
+  font-size: 26px;
+  color: #0f172a;
+}
+
+/* TASK CARD */
+.task-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* TABLE */
+.task-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.task-card thead {
+  background: #f1f5f9;
+}
+
+.task-card th,
+.task-card td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* STATUS */
+.status.inprogress {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn-update {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+}
+
+.btn-complete {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}

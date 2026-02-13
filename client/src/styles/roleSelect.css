@@ -1,0 +1,70 @@
+/* roleSelect.css */
+
+/* Full page container */
+.role-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Heading */
+.role-container h2 {
+  color: #e5e7eb;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Buttons base */
+.role-container button {
+  width: 280px;
+  padding: 18px 0;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Admin button */
+.role-container button:first-of-type {
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  color: white;
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.45);
+}
+
+/* User button */
+.role-container button:last-of-type {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+  color: white;
+  box-shadow: 0 12px 30px rgba(34, 197, 94, 0.45);
+}
+
+/* Hover effect */
+.role-container button:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Active click */
+.role-container button:active {
+  transform: scale(0.97);
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .role-container h2 {
+    font-size: 24px;
+  }
+
+  .role-container button {
+    width: 85%;
+    font-size: 16px;
+  }
+}

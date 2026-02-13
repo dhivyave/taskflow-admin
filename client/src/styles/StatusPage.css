@@ -1,0 +1,133 @@
+.status-layout {
+  display: flex;
+}
+
+.status-content {
+  margin-left: 260px;
+  padding: 30px;
+  width: 100%;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.status-content h2 {
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+}
+.status-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.status-content {
+  margin-left: 240px;
+  padding: 30px;
+  width: 100%;
+}
+
+.status-content h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* SUMMARY CARDS */
+.status-summary {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  min-width: 160px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.summary-card h3 {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.summary-card p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* CHART */
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.no-data {
+  color: #64748b;
+  font-style: italic;
+}
+.motivation-card {
+  background: #e0f2fe;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 20px 0;
+  font-weight: 600;
+  color: #0369a1;
+}
+
+.streak-card {
+  background: #fff7ed;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #9a3412;
+}
+
+.weekly-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.week-bars {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.week-day {
+  text-align: center;
+  flex: 1;
+}
+
+.week-day span {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.bar .fill {
+  height: 100%;
+  background: #3b82f6;
+}

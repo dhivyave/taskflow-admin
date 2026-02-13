@@ -1,0 +1,41 @@
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: linear-gradient(to bottom, #0f172a, #1e293b);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 22px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 0;
+  cursor: pointer;
+  color: #cbd5f5;
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  color: #38bdf8;
+}
+
+/* Push logout to bottom */
+.logout {
+  margin-top: auto;
+  padding-top: 20px;
+  color: #f87171;
+  cursor: pointer;
+}

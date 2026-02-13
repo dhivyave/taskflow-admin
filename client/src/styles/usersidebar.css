@@ -1,0 +1,41 @@
+.usersidebar {
+  width: 240px;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 20px;
+}
+
+.user-name {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+.usersidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.usersidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.usersidebar li:hover {
+  background: #1e293b;
+}
+
+.usersidebar .active {
+  background: #2563eb;
+}
+
+.logout {
+  margin-top: 30px;
+  color: #f87171;
+}

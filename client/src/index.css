@@ -1,0 +1,15 @@
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* LIGHT */
+body.light {
+  background-color: #f8fafc;
+  color: #020617;
+}
+
+/* DARK */
+body.dark {
+  background-color: #020617;
+  color: #e5e7eb;
+}
